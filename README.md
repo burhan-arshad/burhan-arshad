@@ -5,7 +5,7 @@
 <br/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Focused+on+Machine+Learning+and+AI;Shipping+Deployed+ML+%2F+AI+Systems;Built+CNNs%2C+LSTMs+%26+RAG+Pipelines;Turning+Data+Into+Real+Products" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=900&color=00E5FF&center=true&vCenter=true&width=700&lines=AI+%26+Machine+Learning+Developer;Building+Agentic+AI+%26+GenAI+Pipelines;Deep+Learning+%7C+Computer+Vision+%7C+NLP;Shipping+Deployed+ML+%2F+AI+Systems;Turning+Data+Into+Real+Products" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -29,27 +29,27 @@ class Burhan:
     def __init__(self):
         self.name        = "Burhan Arshad"
         self.role        = "AI & Machine Learning Developer"
-        self.education   = "BS Computer Science, 4th Semester"
+        self.education   = "BS Computer Science, 5th Semester"
         self.university  = "University of Central Punjab"
         self.cgpa        = 3.99
         self.location    = "Gujranwala, Pakistan"
-        self.focus       = ["Machine Learning", "Deep Learning",
-                             "NLP", "Generative AI", "Computer Vision"]
-        self.exploring   = "RAG Pipelines & MLOps"
+        self.focus       = ["Generative AI", "Deep Learning", "NLP",
+                             "Computer Vision", "Agentic AI"]
+        self.exploring   = "Autonomous Agents, RAG & MLOps"
         self.philosophy  = "Learn. Build. Break. Improve. Deploy."
 
     def currently_building(self):
-        return "Intelligent, data-driven applications 🤖"
+        return "Autonomous AI agents and end-to-end GenAI pipelines 🤖"
 
 me = Burhan()
 ````
 
-I'm a Computer Science student who believes in **learning by building**. My primary focus is Machine Learning and AI — spanning deep learning, computer vision, NLP, and Retrieval-Augmented Generation — and I always take a model past the notebook and deploy it as a real, usable application. Alongside AI, I also work with full-stack and cloud development, and I coordinate coding-related sessions and presentations for my university's **Coding Club**.
+I'm a Computer Science student who believes in **learning by building**. My focus is Machine Learning and AI, spanning deep learning, computer vision, NLP, Retrieval-Augmented Generation and autonomous agents, and I take every model past the notebook into a deployed, usable application. I'm also a co-founder at **CypherAI**, I work with full-stack and cloud development, and I coordinate sessions and presentations for my university's **Coding Club**.
 
 </td>
 <td valign="top" width="40%">
 
-<img src="https://img.shields.io/badge/STATUS-FOCUSED_ON_ML%2FAI-00E5FF?style=for-the-badge&labelColor=0D0221" /><br/><br/> <img src="https://img.shields.io/badge/SHIPPED-COMPUTER_VISION-8A2BE2?style=for-the-badge&labelColor=0D0221" /><br/><br/> <img src="https://img.shields.io/badge/SHIPPED-GENERATIVE_AI-8A2BE2?style=for-the-badge&labelColor=0D0221" /><br/><br/> <img src="https://img.shields.io/badge/SHIPPED-DEEP_LEARNING_MODELS-8A2BE2?style=for-the-badge&labelColor=0D0221" /><br/><br/> <img src="https://img.shields.io/badge/ROLE-CODING_CLUB_COORDINATOR-8A2BE2?style=for-the-badge&labelColor=0D0221" />
+<img src="https://img.shields.io/badge/STATUS-FOCUSED_ON_ML%2FAI-00E5FF?style=for-the-badge&labelColor=0D0221" /><br/><br/> <img src="https://img.shields.io/badge/SHIPPED-AGENTIC_AI-8A2BE2?style=for-the-badge&labelColor=0D0221" /><br/><br/> <img src="https://img.shields.io/badge/SHIPPED-GENERATIVE_AI-8A2BE2?style=for-the-badge&labelColor=0D0221" /><br/><br/> <img src="https://img.shields.io/badge/SHIPPED-COMPUTER_VISION-8A2BE2?style=for-the-badge&labelColor=0D0221" /><br/><br/> <img src="https://img.shields.io/badge/SHIPPED-DEEP_LEARNING_MODELS-8A2BE2?style=for-the-badge&labelColor=0D0221" /><br/><br/> <img src="https://img.shields.io/badge/ROLE-CODING_CLUB_COORDINATOR-8A2BE2?style=for-the-badge&labelColor=0D0221" />
 
 </td>
 </tr>
@@ -58,6 +58,69 @@ I'm a Computer Science student who believes in **learning by building**. My prim
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0221,50:6A0DAD,100:00E5FF&height=4" />
 
 <h2 align="center">🚀 FEATURED PROJECTS</h2>
+
+<h3>🤖 Agentic AI & Generative AI</h3>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/AGENTIC-END_TO_END_PIPELINE-00E5FF?style=flat-square&labelColor=0D0221" />
+
+### 🎬 Automated Shorts Generator
+
+Agentic pipeline that turns a topic into a fact-checked vertical short and auto-uploads it to YouTube.
+
+`Python` `Gemini API` `Kokoro TTS` `Whisper` `FFmpeg` `Headless Chrome` `Node.js` `SQLite` `YouTube Data API`
+
+[View Repo →](https://github.com/burhan-arshad/genai-animation-generation)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/AGENTIC-DESKTOP_AUTOMATION-00E5FF?style=flat-square&labelColor=0D0221" />
+
+### 🖥️ Personal Desktop Agent
+
+<!-- TODO: replace this description and the tags with the real details from the repo README -->
+AI agent that understands natural-language commands and performs tasks on your desktop.
+
+`Python` `Agentic AI` `LLM`
+
+[View Repo →](https://github.com/burhan-arshad/personal-desktop-agent)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/AGENTIC-VIDEO_AUTOMATION-00E5FF?style=flat-square&labelColor=0D0221" />
+
+### ✂️ YouTube Clipping Agent
+
+<!-- TODO: replace this description and the tags with the real details from the repo README -->
+AI agent that finds the best moments in long YouTube videos and cuts them into short clips.
+
+`Python` `Agentic AI` `LLM` `FFmpeg`
+
+[View Repo →](https://github.com/burhan-arshad/youtube-clipping-agent)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/GENAI-RAG_PIPELINE-00E5FF?style=flat-square&labelColor=0D0221" />
+
+### 📄 RAG Document Assistant
+
+Ask questions about any PDF/TXT using local embeddings, ChromaDB, MMR retrieval and a Groq LLM.
+
+`Python` `LangChain` `ChromaDB` `Sentence-Transformers` `Groq` `Streamlit`
+
+[View Repo →](https://github.com/burhan-arshad/rag-document-summarizer) · [Live Demo →](https://rag-document-summarizer-burhan.streamlit.app/)
+
+</td>
+</tr>
+</table>
 
 <h3>👁️ Computer Vision & Deep Learning</h3>
 
@@ -69,9 +132,7 @@ I'm a Computer Science student who believes in **learning by building**. My prim
 
 ### 🖐️ Real-Time ASL Sign Language Recognition
 
-Computer vision system recognizing American Sign Language alphabet gestures from a **live webcam feed**. Custom CNN trained on 87,000 images (29 classes), served in real time over **FastAPI WebSockets**.
-
-**99.19% validation accuracy**
+Real-time ASL alphabet recognition from a live webcam using a custom CNN served over FastAPI WebSockets.
 
 `Python` `TensorFlow` `Keras` `CNN` `FastAPI` `WebSockets`
 
@@ -82,9 +143,9 @@ Computer vision system recognizing American Sign Language alphabet gestures from
 
 <img src="https://img.shields.io/badge/DL-BEHAVIORAL_CLONING-00E5FF?style=flat-square&labelColor=0D0221" />
 
-### 🚗 Self-Driving Car — Behavioral Cloning
+### 🚗 Self-Driving Car: Behavioral Cloning
 
-End-to-end autonomous driving system inspired by **NVIDIA PilotNet**. A CNN maps raw camera frames directly to steering angles, with multi-camera training and real-time simulator control.
+NVIDIA PilotNet-inspired CNN that maps camera frames to steering angles in a driving simulator.
 
 `Python` `TensorFlow` `Keras` `OpenCV` `CNN`
 
@@ -99,9 +160,7 @@ End-to-end autonomous driving system inspired by **NVIDIA PilotNet**. A CNN maps
 
 ### 🫁 Chest X-Ray Pneumonia Detection
 
-Custom CNN classifying chest X-rays as NORMAL or PNEUMONIA, evaluated **recall-first** since a missed case is the costlier error.
-
-**88% accuracy · 94% pneumonia recall**
+Custom CNN for chest X-ray diagnosis, tuned recall-first: 88% accuracy, 94% pneumonia recall.
 
 `Python` `TensorFlow` `Keras` `CNN` `Streamlit`
 
@@ -112,9 +171,9 @@ Custom CNN classifying chest X-rays as NORMAL or PNEUMONIA, evaluated **recall-f
 
 <img src="https://img.shields.io/badge/DL-43_CLASS_CNN-00E5FF?style=flat-square&labelColor=0D0221" />
 
-### 🚦 GTSRB — German Traffic Sign Recognition
+### 🚦 GTSRB: German Traffic Sign Recognition
 
-CNN trained on the German Traffic Sign Recognition Benchmark to classify **43 traffic sign categories**, with an in-graph augmentation pipeline and a full EDA → preprocessing → training → deployment workflow.
+CNN classifying 43 German traffic sign classes with in-graph augmentation and Streamlit deployment.
 
 `Python` `TensorFlow` `Keras` `CNN` `Streamlit`
 
@@ -124,71 +183,80 @@ CNN trained on the German Traffic Sign Recognition Benchmark to classify **43 tr
 </tr>
 </table>
 
-<h3>🧬 Generative AI & NLP</h3>
+<h3>📊 NLP & Classical ML</h3>
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/GENAI-RAG_PIPELINE-00E5FF?style=flat-square&labelColor=0D0221" />
-
-### 📄 RAG Document Assistant
-
-Retrieval-Augmented Generation app — upload a PDF/TXT and ask questions about it. Local embeddings, **ChromaDB** vector storage, MMR retrieval, and a **Groq**-hosted LLM for grounded, source-traceable answers.
-
-`Python` `LangChain` `ChromaDB` `Sentence-Transformers` `Groq` `Streamlit`
-
-[View Repo →](https://github.com/burhan-arshad/rag-document-summarizer) · [Live Demo →](https://rag-document-summarizer-burhan.streamlit.app/)
-
-</td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <img src="https://img.shields.io/badge/NLP-99%25_ACCURACY-00E5FF?style=flat-square&labelColor=0D0221" />
 
 ### 📱 SMS Spam Classifier
 
-NLP classifier distinguishing spam from legitimate SMS using **TF-IDF + Linear SVM**, tuned via GridSearchCV and deployed with a real-time Streamlit interface.
+TF-IDF + Linear SVM spam detector with ~99% accuracy, deployed on Streamlit.
 
-**~99% accuracy · ~97% macro F1-score**
+`Python` `Scikit-learn` `Streamlit`
 
-`Python` `Scikit-learn` `TF-IDF` `Streamlit`
-
-[View Repo →](https://github.com/burhan-arshad/nlp-spam-detection) · [Live Demo →](https://nlp-spam-detection-burhan.streamlit.app/)
+[Repo →](https://github.com/burhan-arshad/nlp-spam-detection) · [Demo →](https://nlp-spam-detection-burhan.streamlit.app/)
 
 </td>
-</tr>
-</table>
-
-<h3>📊 Classical ML</h3>
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <img src="https://img.shields.io/badge/ML-RECOMMENDER_SYSTEM-00E5FF?style=flat-square&labelColor=0D0221" />
 
-### 🎬 CineMatch — Movie Recommendation System
+### 🎬 CineMatch
 
-Content-based recommender using **TF-IDF + cosine similarity**, served through a dedicated FastAPI backend and a Streamlit frontend, enriched with live TMDB data.
+TF-IDF + cosine-similarity recommender with a FastAPI backend and live TMDB data.
 
-`Python` `Scikit-learn` `FastAPI` `Streamlit` `TMDB API`
+`Python` `Scikit-learn` `FastAPI` `Streamlit`
 
-[View Repo →](https://github.com/burhan-arshad/movie-recommendation-system) · [Live Demo →](https://movie-recommendation-system-burhan.streamlit.app/)
+[Repo →](https://github.com/burhan-arshad/movie-recommendation-system) · [Demo →](https://movie-recommendation-system-burhan.streamlit.app/)
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 <img src="https://img.shields.io/badge/DL-BACKTESTED_SIGNAL-00E5FF?style=flat-square&labelColor=0D0221" />
 
 ### 📈 BTC Directional Signal (LSTM)
 
-LSTM trained on 100,000 hourly BTC/USDT candles and 15 technical indicators to predict short-term price direction, judged by **out-of-sample backtesting** instead of accuracy.
+LSTM on hourly BTC data, backtested out-of-sample: 53.6% directional win rate.
 
-**53.6% directional win rate (backtested)**
+`Python` `TensorFlow` `LSTM` `Streamlit`
 
-`Python` `TensorFlow` `Keras` `LSTM` `Pandas` `Streamlit`
+[Repo →](https://github.com/burhan-arshad/crypto-price-predictor) · [Demo →](https://crypto-price-predictor-burhan.streamlit.app/)
 
-[View Repo →](https://github.com/burhan-arshad/crypto-price-predictor) · [Live Demo →](https://crypto-price-predictor-burhan.streamlit.app/)
+</td>
+</tr>
+</table>
+
+<h3>☁️ Full-Stack & SaaS</h3>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/SAAS-MULTI--TENANT-00E5FF?style=flat-square&labelColor=0D0221" />
+
+### 📦 Cloud-Based SaaS Inventory System
+
+Multi-tenant inventory platform with tenant isolation and real-time sync on Supabase.
+
+`TypeScript` `PostgreSQL` `Supabase` `SQL` `Vercel`
+
+[View Repo →](https://github.com/burhan-arshad/inventory-saas) · [Live Demo →](https://inventory-saas-eight.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/WEB-CYPHERAI_PORTFOLIO-00E5FF?style=flat-square&labelColor=0D0221" />
+
+### 🌐 CypherAI Portfolio Website
+
+Animated CypherAI portfolio and studio site built with Astro, Tailwind and GSAP.
+
+`Astro` `Tailwind CSS` `GSAP` `JavaScript` `Cloudflare Pages`
+
+[View Repo →](https://github.com/burhan-arshad/burhan-cypherai-porfolio) · [Live Site →](https://burhan.cypherai.tech/)
 
 </td>
 </tr>
@@ -196,33 +264,39 @@ LSTM trained on 100,000 hourly BTC/USDT candles and 15 technical indicators to p
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0221,50:6A0DAD,100:00E5FF&height=4" />
 
-<h2 align="center">🧪 EVALUATION PHILOSOPHY</h2>
+<h2 align="center">🧪 ENGINEERING PHILOSOPHY</h2>
 
 <div align="center">
 <table width="100%">
 <tr>
-<td width="25%" align="center" valign="top">
+<td width="20%" align="center" valign="top">
 
 <img src="https://img.shields.io/badge/-RECALL_FIRST-8A2BE2?style=flat-square&labelColor=0D0221" /><br/><br/>
-Pneumonia detection is tuned for **recall**, not raw accuracy — a missed positive case is the costlier mistake.
+Pneumonia detection is tuned for **recall**, not raw accuracy. A missed positive is the costlier mistake.
 
 </td>
-<td width="25%" align="center" valign="top">
+<td width="20%" align="center" valign="top">
 
 <img src="https://img.shields.io/badge/-BACKTESTED-8A2BE2?style=flat-square&labelColor=0D0221" /><br/><br/>
-The BTC signal is judged by **Sharpe ratio, drawdown & win rate** with transaction costs — never by classification accuracy alone.
+The BTC signal is judged by **Sharpe ratio, drawdown & win rate** with transaction costs.
 
 </td>
-<td width="25%" align="center" valign="top">
+<td width="20%" align="center" valign="top">
 
 <img src="https://img.shields.io/badge/-NO_LEAKAGE-8A2BE2?style=flat-square&labelColor=0D0221" /><br/><br/>
 Time-series models use strict **chronological splits**, with scalers fit only on training data.
 
 </td>
-<td width="25%" align="center" valign="top">
+<td width="20%" align="center" valign="top">
 
 <img src="https://img.shields.io/badge/-TRACEABLE-8A2BE2?style=flat-square&labelColor=0D0221" /><br/><br/>
 The RAG pipeline surfaces **retrieved source chunks** with every answer, so outputs stay verifiable.
+
+</td>
+<td width="20%" align="center" valign="top">
+
+<img src="https://img.shields.io/badge/-CODE_VERIFIED-8A2BE2?style=flat-square&labelColor=0D0221" /><br/><br/>
+In agentic pipelines, LLMs produce text and code that **deterministic checks** validate before anything ships.
 
 </td>
 </tr>
@@ -239,7 +313,7 @@ The RAG pipeline surfaces **retrieved source chunks** with every answer, so outp
 |---|---|
 | **Degree** | BS Computer Science |
 | **Institution** | University of Central Punjab |
-| **Status** | 4th Semester |
+| **Status** | 5th Semester |
 | **CGPA** | 3.99 / 4.00 |
 | **Role** | Coding Club Coordinator |
 
@@ -252,22 +326,28 @@ The RAG pipeline surfaces **retrieved source chunks** with every answer, so outp
 <div align="center">
 <table width="100%">
 <tr>
-<td width="33%" align="center" valign="top">
+<td width="25%" align="center" valign="top">
 
 <img src="https://img.shields.io/badge/-ML_%2F_DL_MODELS-00E5FF?style=flat-square&labelColor=0D0221" /><br/><br/>
-Classification, regression, and deep learning models — from raw data to a trained, evaluated, deployable model.
+Classification, regression, and deep learning models, from raw data to a trained, evaluated, deployable model.
 
 </td>
-<td width="33%" align="center" valign="top">
+<td width="25%" align="center" valign="top">
 
 <img src="https://img.shields.io/badge/-GENAI_%2F_RAG-00E5FF?style=flat-square&labelColor=0D0221" /><br/><br/>
 RAG pipelines, LLM-integrated apps, embeddings, and vector-database-backed retrieval systems.
 
 </td>
-<td width="33%" align="center" valign="top">
+<td width="25%" align="center" valign="top">
+
+<img src="https://img.shields.io/badge/-AI_AGENTS-00E5FF?style=flat-square&labelColor=0D0221" /><br/><br/>
+Autonomous agents and automated content pipelines with LLM failover, quality gates and scheduling.
+
+</td>
+<td width="25%" align="center" valign="top">
 
 <img src="https://img.shields.io/badge/-MODEL_DEPLOYMENT-00E5FF?style=flat-square&labelColor=0D0221" /><br/><br/>
-Taking a model from notebook to production via FastAPI, WebSockets, or Streamlit.
+Taking a model from notebook to production via FastAPI, WebSockets, Streamlit or a full-stack SaaS.
 
 </td>
 </tr>
@@ -280,7 +360,7 @@ Taking a model from notebook to production via FastAPI, WebSockets, or Streamlit
 
 <div align="center">
 
-**Languages** <br/> <img src="https://go-skill-icons.vercel.app/api/icons?i=cpp,python,cs,js,html,css" />
+**Languages** <br/> <img src="https://go-skill-icons.vercel.app/api/icons?i=cpp,python,cs,js,ts,html,css" />
 
 <br/><br/>
 
@@ -288,17 +368,21 @@ Taking a model from notebook to production via FastAPI, WebSockets, or Streamlit
 
 <br/><br/>
 
-**Generative AI & NLP** <br/> <img src="https://go-skill-icons.vercel.app/api/icons?i=langchain,huggingface,groq" />
+**Generative AI, Agents & NLP** <br/> <img src="https://go-skill-icons.vercel.app/api/icons?i=langchain,huggingface,groq,gemini,ffmpeg" />
 <br/>
-<sub>+ ChromaDB · Sentence-Transformers · Uvicorn</sub>
+<img src="https://img.shields.io/badge/-Whisper-00E5FF?style=flat-square&labelColor=0D0221" /> <img src="https://img.shields.io/badge/-Kokoro_TTS-00E5FF?style=flat-square&labelColor=0D0221" /> <img src="https://img.shields.io/badge/-ChromaDB-00E5FF?style=flat-square&labelColor=0D0221" /> <img src="https://img.shields.io/badge/-Sentence--Transformers-00E5FF?style=flat-square&labelColor=0D0221" />
 
 <br/><br/>
 
-**Deployment & MLOps** <br/> <img src="https://go-skill-icons.vercel.app/api/icons?i=fastapi,streamlit,git,github" />
+**Backend, Deployment & MLOps** <br/> <img src="https://go-skill-icons.vercel.app/api/icons?i=fastapi,nodejs,streamlit,sqlite,git,github" />
 
 <br/><br/>
 
-**Web Development** <br/> <img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,js,tailwind,wordpress" />
+**Web & Cloud** <br/> <img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,js,ts,tailwind,astro,vercel,cloudflare,wordpress" />
+
+<br/><br/>
+
+**Databases** <br/> <img src="https://go-skill-icons.vercel.app/api/icons?i=postgresql,supabase,sqlite" />
 
 <br/><br/>
 
@@ -306,7 +390,7 @@ Taking a model from notebook to production via FastAPI, WebSockets, or Streamlit
 
 <br/><br/>
 
-**Tools & Platforms** <br/> <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,vscode,postgresql,supabase" />
+**Tools** <br/> <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,vscode" />
 
 </div>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0221,50:6A0DAD,100:00E5FF&height=4" />
@@ -319,9 +403,9 @@ Taking a model from notebook to production via FastAPI, WebSockets, or Streamlit
 
 <br/>
 
+<img src="https://img.shields.io/badge/NOW-AGENTIC_AI-00E5FF?style=for-the-badge&labelColor=0D0221" />
 <img src="https://img.shields.io/badge/NOW-RAG_PIPELINES-00E5FF?style=for-the-badge&labelColor=0D0221" />
-<img src="https://img.shields.io/badge/NOW-MLOPS-00E5FF?style=for-the-badge&labelColor=0D0221" />
-<img src="https://img.shields.io/badge/NEXT-AGENTIC_AI-8A2BE2?style=for-the-badge&labelColor=0D0221" />
+<img src="https://img.shields.io/badge/NEXT-MLOPS-8A2BE2?style=for-the-badge&labelColor=0D0221" />
 
 </div>
 
@@ -362,7 +446,7 @@ Taking a model from notebook to production via FastAPI, WebSockets, or Streamlit
 
 <div align="center">
 
-<a href="mailto:burhanarshad707@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0D0221?style=for-the-badge&logo=gmail&logoColor=00E5FF" /></a> <a href="https://www.linkedin.com/in/burhan-arshad-816473324/"><img src="https://img.shields.io/badge/LINKEDIN-0D0221?style=for-the-badge&logo=linkedin&logoColor=00E5FF" /></a> <a href="https://www.upwork.com/freelancers/~01ea7bfad0ddb63528"><img src="https://img.shields.io/badge/UPWORK-0D0221?style=for-the-badge&logo=upwork&logoColor=00E5FF" /></a> <a href="https://www.instagram.com/https_jerry24/"><img src="https://img.shields.io/badge/INSTAGRAM-0D0221?style=for-the-badge&logo=instagram&logoColor=00E5FF" /></a> <a href="https://wa.me/923147089020"><img src="https://img.shields.io/badge/WHATSAPP-0D0221?style=for-the-badge&logo=whatsapp&logoColor=00E5FF" /></a>
+<a href="mailto:burhanarshad707@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0D0221?style=for-the-badge&logo=gmail&logoColor=00E5FF" /></a> <a href="https://www.linkedin.com/in/burhan-arshad-816473324/"><img src="https://img.shields.io/badge/LINKEDIN-0D0221?style=for-the-badge&logo=linkedin&logoColor=00E5FF" /></a> <a href="https://www.upwork.com/freelancers/~01ea7bfad0ddb63528"><img src="https://img.shields.io/badge/UPWORK-0D0221?style=for-the-badge&logo=upwork&logoColor=00E5FF" /></a> <a href="https://burhan.cypherai.tech/"><img src="https://img.shields.io/badge/PORTFOLIO-0D0221?style=for-the-badge&logo=googlechrome&logoColor=00E5FF" /></a> <a href="https://www.instagram.com/https_jerry24/"><img src="https://img.shields.io/badge/INSTAGRAM-0D0221?style=for-the-badge&logo=instagram&logoColor=00E5FF" /></a> <a href="https://wa.me/923147089020"><img src="https://img.shields.io/badge/WHATSAPP-0D0221?style=for-the-badge&logo=whatsapp&logoColor=00E5FF" /></a>
 
 <br/><br/>
 
@@ -371,5 +455,3 @@ Taking a model from notebook to production via FastAPI, WebSockets, or Streamlit
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,50:6A0DAD,100:00E5FF&height=130&section=footer" />
-
-</div>
